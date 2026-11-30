@@ -21,7 +21,7 @@
                 "open_issues": 88,
                 "owner": "windtf",
                 "repo": "wireproxy",
-                "stars": 5931,
+                "stars": 5934,
                 "topics": [
                   "golang",
                   "network",
@@ -303,11 +303,11 @@
                 "id": 273871859,
                 "language": "Go",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-29T05:00:37Z",
-                "open_issues": 108,
+                "last_commit": "2026-11-30T11:17:16Z",
+                "open_issues": 111,
                 "owner": "juanfont",
                 "repo": "headscale",
-                "stars": 46219,
+                "stars": 46269,
                 "topics": [
                   "tailscale",
                   "tailscale-control-server",
@@ -329,11 +329,11 @@
                 "id": 357897199,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T17:20:14Z",
-                "open_issues": 806,
+                "last_commit": "2026-11-30T21:55:18Z",
+                "open_issues": 807,
                 "owner": "netbirdio",
                 "repo": "netbird",
-                "stars": 31380,
+                "stars": 31415,
                 "topics": [
                   "golang",
                   "mesh",
@@ -361,8 +361,8 @@
                 "id": 351486934,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T23:43:38Z",
-                "open_issues": 245,
+                "last_commit": "2026-11-30T06:44:10Z",
+                "open_issues": 246,
                 "owner": "gravitl",
                 "repo": "netmaker",
                 "stars": 11887,
@@ -407,7 +407,7 @@
                 "open_issues": 85,
                 "owner": "tonarino",
                 "repo": "innernet",
-                "stars": 5590,
+                "stars": 5589,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:49:28.242Z"
@@ -428,7 +428,7 @@
                 "open_issues": 101,
                 "owner": "squat",
                 "repo": "kilo",
-                "stars": 2303,
+                "stars": 2302,
                 "topics": [
                   "cni",
                   "federation",
@@ -540,7 +540,7 @@
                 "open_issues": 80,
                 "owner": "trailofbits",
                 "repo": "algo",
-                "stars": 30492,
+                "stars": 30493,
                 "topics": [
                   "ansible",
                   "encryption",
@@ -569,11 +569,11 @@
                 "id": 257787813,
                 "language": "Elixir",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T17:33:01Z",
-                "open_issues": 462,
+                "last_commit": "2026-11-30T21:45:12Z",
+                "open_issues": 440,
                 "owner": "firezone",
                 "repo": "firezone",
-                "stars": 9207,
+                "stars": 9206,
                 "topics": [
                   "cloud",
                   "devsecops",
@@ -611,7 +611,7 @@
                 "open_issues": 59,
                 "owner": "IAmStoxe",
                 "repo": "wirehole",
-                "stars": 4976,
+                "stars": 4977,
                 "topics": [
                   "ad-blocking",
                   "adblock",
@@ -840,7 +840,7 @@
                     "open_issues": 1,
                     "owner": "linuxserver",
                     "repo": "docker-wireguard",
-                    "stars": 3660,
+                    "stars": 3659,
                     "topics": [
                       "hacktoberfest"
                     ]
@@ -950,7 +950,7 @@
                 "open_issues": 37,
                 "owner": "MindFlavor",
                 "repo": "prometheus_wireguard_exporter",
-                "stars": 607,
+                "stars": 608,
                 "topics": [
                   "prometheus-exporter",
                   "rust",
@@ -985,7 +985,7 @@
                     "open_issues": 125,
                     "owner": "angristan",
                     "repo": "wireguard-install",
-                    "stars": 11452,
+                    "stars": 11456,
                     "topics": [
                       "linux",
                       "nat",
@@ -1036,11 +1036,11 @@
                     "id": 197113333,
                     "language": "Go",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T05:00:11Z",
+                    "last_commit": "2026-11-30T05:59:09Z",
                     "open_issues": 14,
                     "owner": "xjasonlyu",
                     "repo": "tun2socks",
-                    "stars": 5598,
+                    "stars": 5600,
                     "topics": [
                       "go",
                       "gvisor",
@@ -1077,7 +1077,7 @@
                     "open_issues": 0,
                     "owner": "Nyr",
                     "repo": "wireguard-install",
-                    "stars": 4930,
+                    "stars": 4928,
                     "topics": [
                       "almalinux",
                       "bash",
@@ -1144,7 +1144,7 @@
                     "open_issues": 10,
                     "owner": "k4yt3x",
                     "repo": "wg-meshconf",
-                    "stars": 1057,
+                    "stars": 1056,
                     "topics": [
                       "mesh-generation",
                       "mesh-networks",
@@ -1385,11 +1385,11 @@
                     "id": 369764441,
                     "language": "TypeScript",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-11-27T07:04:46Z",
+                    "last_commit": "2026-11-30T09:20:03Z",
                     "open_issues": 38,
                     "owner": "wg-easy",
                     "repo": "wg-easy",
-                    "stars": 27621,
+                    "stars": 27633,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:49:28.242Z"
@@ -1439,7 +1439,7 @@
                     "open_issues": 34,
                     "owner": "h44z",
                     "repo": "wg-portal",
-                    "stars": 1879,
+                    "stars": 1881,
                     "topics": [
                       "ldap",
                       "ui",
@@ -1579,7 +1579,7 @@
                     "open_issues": 2,
                     "owner": "TunnlTo",
                     "repo": "desktop-app",
-                    "stars": 1952,
+                    "stars": 1953,
                     "topics": [
                       "split-tunnel",
                       "split-tunneling",
@@ -1662,7 +1662,7 @@
                     "open_issues": 96,
                     "owner": "WGDashboard",
                     "repo": "WGDashboard",
-                    "stars": 3795,
+                    "stars": 3796,
                     "topics": [
                       "dashboard",
                       "flask-application",
@@ -1708,7 +1708,7 @@
                     "open_issues": 35,
                     "owner": "ViRb3",
                     "repo": "wgcf",
-                    "stars": 8941,
+                    "stars": 8946,
                     "topics": [
                       "client",
                       "cloudflare",
@@ -1740,11 +1740,11 @@
                     "id": 114742422,
                     "language": "Rust",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-29T16:45:02Z",
-                    "open_issues": 165,
+                    "last_commit": "2026-11-30T20:54:02Z",
+                    "open_issues": 160,
                     "owner": "mullvad",
                     "repo": "mullvadvpn-app",
-                    "stars": 7827,
+                    "stars": 7830,
                     "topics": [
                       "electron",
                       "nodejs",
@@ -1895,7 +1895,7 @@
                 "open_issues": 116,
                 "owner": "cloudflare",
                 "repo": "boringtun",
-                "stars": 7285,
+                "stars": 7286,
                 "topics": [
                   "cloudflare",
                   "rust",
@@ -1975,7 +1975,7 @@
                 "open_issues": 1,
                 "owner": "linuxserver",
                 "repo": "docker-wireguard",
-                "stars": 3660,
+                "stars": 3659,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -1994,7 +1994,7 @@
                 "id": 396060550,
                 "language": "Shell",
                 "license": null,
-                "last_commit": "2026-11-15T00:02:33Z",
+                "last_commit": "2026-11-30T21:24:26Z",
                 "open_issues": 1,
                 "owner": "patte",
                 "repo": "fly-tailscale-exit",
@@ -2018,7 +2018,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:41:27.706Z",
+    "last_updated": "2026-11-30T22:22:47.361Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of WireGuard tools, projects, and resources.",
